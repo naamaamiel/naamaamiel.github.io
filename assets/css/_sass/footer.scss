@@ -1,7 +1,6 @@
 /* Footer */
 footer {
     clear: both;
-    margin-top: 2em;
 }
 
 /* Footer navigation links */
@@ -11,6 +10,11 @@ footer {
 
 /* Footer copyrights */
 .copy {
-    color: #aaa;
+    color: $footer-text-color;
+
+    @media (prefers-color-scheme: dark) {
+      color: $footer-text-color-dark;
+    }
+
     text-align: center;
 }

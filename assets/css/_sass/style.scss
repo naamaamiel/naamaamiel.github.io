@@ -27,14 +27,29 @@ main {
   flex: 1 0 auto;
 }
 
-h1,
-h2,
+h1 {
+  font-family: "Atkinson Hyperlegible Next", sans-serif;
+  font-weight: bold;
+  line-height: 1.8;
+  margin: 0;
+  text-transform: inherit;
+}
+
+h2 {
+  margin-top: 1;
+  margin-bottom: 0;
+  font-family: "Atkinson Hyperlegible Next", sans-serif;
+  font-weight: bold;
+  line-height: 1.8;
+  text-transform: inherit; 
+}
+
 h3,
 h4,
 h5,
 h6 {
-  font-family: "Lato", "Helvetica Neue", Helvetica, sans-serif;
-  font-weight: bold;
+  font-family: "Atkinson Hyperlegible Next", sans-serif;
+  font-weight: lighter;
   line-height: 1.8;
   margin: 0;
   text-transform: inherit;
@@ -43,6 +58,9 @@ h6 {
 
 a {
   color: $brand-color;
+  @media (prefers-color-scheme: dark) {
+    color: $brand-color-dark;
+  }
   text-decoration: none;
 
   &:hover {
@@ -57,7 +75,9 @@ a {
 
 
 
-p a {
+p a,
+ul li a,
+ol li a {
   color: $text-color;
   text-decoration: none;
   background: -webkit-linear-gradient(transparent 90%, lighten($brand-color, 10%) 10%);
@@ -83,7 +103,6 @@ p a {
     color: $text-color-dark;
   }
 }
-
 
 figure {
   margin: 0;
@@ -116,8 +135,7 @@ code {
 blockquote {
   border-left: 2px solid $brand-color;
   padding-left: 1em;
-  font-family: Georgia, Times, Times New Roman, serif;
-  font-size: 0.9*$base-font-size;
+  font-family: "Atkinson Hyperlegible Next", sans-serif;
   font-style: italic;
 }
 
@@ -205,14 +223,21 @@ blockquote {
   outline: none;
   cursor: pointer;
   font-size: 16px;
+  font-family: "Atkinson Hyperlegible Next";
   line-height: 20px;
-  font-weight: 600;
-  border-radius: 8px;
+  font-weight: bold;
+  border-radius: 16px;
   padding: 13px 23px;
-  border: 1px solid #222222;
+  border: 1px solid $brand-color;
   transition: box-shadow 0.2s ease 0s, -ms-transform 0.1s ease 0s, -webkit-transform 0.1s ease 0s, transform 0.1s ease 0s;
-  background: #fff;
-  color: #222222;
+  background: $brand-color;
+  color: $body-bg;
+
+  @media (prefers-color-scheme: dark) {
+    border: 1px solid $brand-color-dark;
+    background: $brand-color-dark;
+    color: $body-bg-dark;
+  }
 
   :hover {
     border-color: #000000;
@@ -223,4 +248,13 @@ blockquote {
 /* Article list in blog and archive page */
 .article-list {
   margin: 1em 0;
+}
+
+.nav-link.active {
+  text-decoration: underline;
+}
+
+.description {
+  margin-top: 0;
+  margin-bottom: 1;
 }

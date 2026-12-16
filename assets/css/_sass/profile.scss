@@ -1,12 +1,16 @@
 /* Profile */
 .profile {
     border-style: solid;
-    border-color: $light-gray;
+    border-color: $brand-color;
     margin-left: 1rem;
     margin-right: 1rem;
     margin-bottom: 1rem;
     border-radius: 6px;
     border-radius: 50%;
+
+    @media (prefers-color-scheme: dark) {
+      border-color: $brand-color-dark;
+    }
 }
 
 .left {

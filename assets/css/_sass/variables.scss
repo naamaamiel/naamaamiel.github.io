@@ -1,22 +1,24 @@
-$base-font-family: 'Work Sans', sans-serif;
+$base-font-family: 'Atkinson Hyperlegible Next', sans-serif;
 $base-font-size:   20px;
 $base-font-weight: 400;
 $small-font-size:  $base-font-size * 0.875;
 $base-line-height: 1.7;
 
 $spacing-unit:     30px;
-$light-gray: gray;
 $text-color:       #333;
-$background-color: #fdfdfd;
-$brand-color:      #60c17d;
+$background-color: #fcfcfc;
+$brand-color:      #265f5f;
+$brand-color-dark: #60c1bb;
 $projectbox-text:  #1e2126;
 
 // Color scheme for light
-$body-bg: #fdfdfd;
-$projectbox: #c3e1c9;
+$body-bg: #fcfcfc;
+$projectbox: #c3e1e0;
 $text-color: #333;
+$footer-text-color: #3f5a5f;
 
 // Color scheme for dark modes
-$body-bg-dark: #23272d;
+$body-bg-dark: #12161a;
 $projectbox-dark: lighten(#98a0ac, 2%);
-$text-color-dark: #98a0ac;
+$text-color-dark: #9ca4b0;
+$footer-text-color-dark: #8aaab1;

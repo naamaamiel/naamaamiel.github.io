@@ -1,21 +1,19 @@
 ---
+title: Home
 layout: about
 permalink: /
 profile:
   align: right
-  image: profile.png
+  image: namiel.jpg
 published: true
 ---
 
-[Gradfolio](https://github.com/jitinnair1/gradfolio){:target="_blank"} is a responsive, dark-mode ready Jekyll theme designed keeping academia in mind. The easiest way to install the theme is to fork it using GitHub. Check the README file for [instructions](https://github.com/jitinnair1/gradfolio#installation){:target="_blank"}.
+I am a computer science educator focusing on computer architecture and computer systems. I teach sessionally at the [Paul G. Allen School of Computer Science and Engineering](https://www.cs.washington.edu/) at the University of Washington, Seattle. My goal is to foster engaging, welcoming classroom spaces that serve students of diverse academic backgrounds.
 
-If you want to use this space to write your biography here, edit the `index.md` file. You can put a picture in, too. Rename your picture to `profile.png` and put it in the `assets/images/` folder.
+As part of my research work, I authored [gem5in5](https://gem5in5.com/), a self-paced online course for learning the [gem5 Simulator System](https://www.gem5.org/), which I still maintain. I collaboratively adapted this course into a week-long [in-person bootcamp](https://gem5bootcamp.github.io/latin-america-2026/).
 
-The social-icons footer can be used to link profiles from GitHub, OrcID and ReasearchGate apart form the usual suspects. You can add your user ID in the `_config.yml` file to link your accounts.
+I received my M.S. in Computer Science in 2026 from the University of Washington, Seattle. In 2025, I graduated *magna cum laude* with my B.S. in Computer Science from the same institution. I was honored to receive the [Bob Bandes Memorial Award for Excellence in Teaching](https://www.cs.washington.edu/academics/teaching-assistants/bob-bandes-award/) that year.
 
-PS: If you liked the theme, do star it on GitHub!
+You can find me on [LinkedIn](https://www.linkedin.com/in/naama-amiel-6199a4218/) and [GitHub](https://github.com/naamaamiel).
 
-### Also, check out:
-
-- [autoCV](https://github.com/jitinnair1/autocv) - a LaTeX template that builds and deploys the CV using GitHub Actions, so you will always have a ready link for your latest CV
-- [Tail](https://github.com/jitinnair1/tail) - a minimal, quick-setup template for a blog
+> I'll be at [SIGCSE TS 2027!](https://2027.sigcse-ts.acm.org/) If we run into each other, please don't hesitate to say hello.
