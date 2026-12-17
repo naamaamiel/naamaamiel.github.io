@@ -9,6 +9,6 @@ My research focuses on the intersection of computer architecture and computer sc
 
 - <u>Thesis</u>: [Learn You a gem5: Development of a Self-Paced Online Course for the gem5 Computer Architecture Simulator System](/assets/files/MS_Thesis_NA.pdf)
 
-This work has already had real impact: in 2026, I had the opportunity to collaborate with colleagues at CU Boulder and the University of Buenos Aires to adapt my gem5in5 materials into a week-long in-person bootcamp held at the University of Buenos Aires. Students attended lectures, followed along with hands-on examples, and completed three homework assignments. All bootcamp materials are archived online to be used by future bootcamp organizers.
+In 2026, I had the opportunity to collaborate with colleagues at CU Boulder and the University of Buenos Aires to adapt my gem5in5 materials into a week-long in-person bootcamp held at the University of Buenos Aires. Students attended lectures, followed along with hands-on examples, and completed three homework assignments. All bootcamp materials are archived online to be used by future bootcamp organizers.
 
 - <u>Bootcamp webpage</u>: [gem5 Bootcamp Latin America 2026](https://gem5bootcamp.github.io/latin-america-2026/)

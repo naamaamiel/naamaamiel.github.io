@@ -1,9 +1,8 @@
 title: Naama Amiel
 description: she/her ● nah-ah-MAH ah-mee-EHL
 
-baseurl: #name of GitHub repository
-url: "" #custom url to be used instead of GitHub repository
-email: #
+baseurl: "/"
+url: "https://naamaamiel.github.io"
 
 # Markdown
 highlighter: rouge
